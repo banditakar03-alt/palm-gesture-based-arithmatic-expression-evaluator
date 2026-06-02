@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Gesture Calculator</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg,#141e30,#243b55);
+            color: white;
+            overflow: hidden;
+        }
+
+        .container {
+            display: flex;
+            height: 100vh;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 80px;
+        }
+
+        .text-section {
+            max-width: 500px;
+        }
+
+        h1 {
+            font-size: 55px;
+            color: #00ffff;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 18px;
+            color: #ccc;
+            margin-bottom: 40px;
+        }
+
+        .btn {
+            padding: 15px 35px;
+            background: #00ffff;
+            color: black;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 20px #00ffff;
+        }
+
+        .image-section img {
+            width: 500px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .footer {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: #aaa;
+            font-size: 14px;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="text-section">
+        <h1>Control Math With Your Hands ✋</h1>
+        <p>
+            Experience the future of interaction.
+            Perform real-time calculations using AI-powered gesture recognition.
+        </p>
+
+        <a href="/calculator">
+            <button class="btn">Get Started 🚀</button>
+        </a>
+    </div>
+
+    <div class="image-section">
+        <img src="https://cdn-icons-png.flaticon.com/512/1055/1055646.png">
+    </div>
+
+</div>
+
+<div class="footer">
+    Powered by MediaPipe • TensorFlow • Flask
+</div>
+
+</body>
+</html>

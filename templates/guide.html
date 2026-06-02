@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gesture Guide - AI Gesture Calculator</title>
+
+    <style>
+        body{
+            margin:0;
+            font-family:'Segoe UI',sans-serif;
+            background:#0f172a;
+            color:white;
+            padding:40px;
+        }
+
+        .container{
+            max-width:900px;
+            margin:auto;
+            background:#1e293b;
+            padding:40px;
+            border-radius:20px;
+            box-shadow:0 0 30px rgba(0,0,0,0.6);
+        }
+
+        h1{
+            text-align:center;
+            color:#22d3ee;
+            margin-bottom:20px;
+        }
+
+        h2{
+            color:#38bdf8;
+            margin-top:30px;
+        }
+
+        p{
+            color:#cbd5e1;
+            line-height:1.6;
+        }
+
+        ul{
+            color:#94a3b8;
+            line-height:1.8;
+        }
+
+        .buttons{
+            margin-top:40px;
+            text-align:center;
+        }
+
+        .btn{
+            padding:12px 25px;
+            margin:10px;
+            border:none;
+            border-radius:10px;
+            font-weight:bold;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .download{
+            background:#22d3ee;
+            color:black;
+        }
+
+        .back{
+            background:#ef4444;
+            color:white;
+        }
+
+        .btn:hover{
+            transform:scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🖐 AI Gesture Calculator User Guide</h1>
+
+    <p>
+        Welcome to the AI Gesture Calculator. This smart system allows you
+        to perform mathematical calculations using only your hand gestures.
+        The camera detects your hand landmarks and converts them into numbers
+        and mathematical operations in real-time.
+    </p>
+
+    <h2>📌 How To Use</h2>
+    <ul>
+        <li>1. Click "Open Calculator" on the main page.</li>
+        <li>2. Position your hand clearly in front of the camera.</li>
+        <li>3. Hold your gesture steady for 1 second.</li>
+        <li>4. The system will automatically detect and add it to the expression.</li>
+        <li>5. Show the "Equal" gesture to calculate the result.</li>
+    </ul>
+
+    <h2>🔢 Supported Gestures</h2>
+    <ul>
+        <li>Digits: 0 to 9</li>
+        <li>Plus (+)</li>
+        <li>Minus (-)</li>
+        <li>Multiply (*)</li>
+        <li>Divide (/)</li>
+        <li>Equal (=)</li>
+        <li>Backspace → Deletes last input</li>
+        <li>Clear → Resets full expression</li>
+    </ul>
+
+    <h2>⚠ Tips For Best Accuracy</h2>
+    <ul>
+        <li>Ensure proper lighting.</li>
+        <li>Keep background plain if possible.</li>
+        <li>Hold gestures steady.</li>
+        <li>Do not move hand too fast.</li>
+    </ul>
+
+    <h2>🧠 Technology Used</h2>
+    <p>
+        This application uses MediaPipe for hand landmark detection
+        and a Deep Learning model trained on hand gesture landmarks.
+        It processes gestures in real-time through a Flask web application.
+    </p>
+
+    <div class="buttons">
+        <a href="/download_guide">
+            <button class="btn download">📄 Download Guide (PDF)</button>
+        </a>
+
+        <a href="/calculator">
+            <button class="btn back">⬅ Back to Calculator</button>
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>

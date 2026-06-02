@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Gesture Calculator</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Segoe UI',sans-serif;
+        }
+
+        body{
+            background:#0f172a;
+            color:white;
+        }
+
+        /* ---------- HEADER ---------- */
+        .header{
+            background:#111827;
+            padding:18px 40px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            box-shadow:0 4px 20px rgba(0,0,0,0.5);
+        }
+
+        .logo{
+            font-size:22px;
+            font-weight:bold;
+            color:#22d3ee;
+        }
+
+        .buttons button{
+            padding:10px 18px;
+            margin-left:10px;
+            border:none;
+            border-radius:8px;
+            cursor:pointer;
+            font-weight:600;
+            transition:0.3s;
+        }
+
+        .open-btn{ background:#22d3ee; color:black; }
+        .stop-btn{ background:#ef4444; color:white; }
+        .guide-btn{ background:#a855f7; color:white; }
+        .desc-btn{ background:#f59e0b; color:black; }
+        .exit-btn{background:#64748b;color:white;}
+
+    .exit-btn:hover{
+        background:#334155;
+    }
+
+        .buttons button:hover{
+            transform:scale(1.05);
+        }
+
+        /* ---------- MAIN SECTION ---------- */
+        .main{
+            padding:40px;
+            text-align:center;
+        }
+
+        .main h1{
+            font-size:38px;
+            color:#22d3ee;
+            margin-bottom:10px;
+        }
+
+        .main p{
+            color:#cbd5e1;
+            margin-bottom:30px;
+        }
+
+        /* ---------- VIDEO ---------- */
+        .video-container{
+            display:none;
+            margin-top:20px;
+        }
+
+        .video-container img{
+            border-radius:20px;
+            border:3px solid #22d3ee;
+            box-shadow:0 0 30px #22d3ee;
+            width:900px;
+            max-width:95%;
+        }
+
+        /* ---------- CARD SECTION ---------- */
+        .features{
+            margin-top:50px;
+            display:flex;
+            justify-content:center;
+            gap:40px;
+            flex-wrap:wrap;
+        }
+
+        .card{
+            background:#1e293b;
+            padding:25px;
+            width:260px;
+            border-radius:16px;
+            box-shadow:0 10px 30px rgba(0,0,0,0.5);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+        }
+
+        .card h3{
+            color:#22d3ee;
+            margin-bottom:10px;
+        }
+
+        .card p{
+            color:#94a3b8;
+            font-size:14px;
+        }
+
+    </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <div class="logo">🤖 AI Gesture Calculator</div>
+
+    <div class="buttons">
+        <button class="guide-btn" onclick="goToGuide()">Gesture Guide</button>
+        <button class="desc-btn" onclick="goToDescription()">Description</button>
+        <button class="open-btn" onclick="startCamera()">Open Calculator</button>
+        <button class="stop-btn" onclick="stopCamera()">Stop Camera</button>
+        <button class="exit-btn" onclick="goHome()">Exit</button>
+    </div>
+</div>
+
+<!-- MAIN -->
+<div class="main">
+
+    <h1>Real-Time AI Powered Calculator ✋</h1>
+    <p>Use your hand gestures to perform mathematical calculations instantly.</p>
+
+    <!-- VIDEO STREAM -->
+    <div class="video-container" id="videoSection">
+        <img id="videoFeed">
+    </div>
+
+    <!-- FEATURE CARDS -->
+    <div class="features">
+        <div class="card">
+            <h3>⚡ Real Time</h3>
+            <p>Instant prediction using MediaPipe and Deep Learning model.</p>
+        </div>
+
+        <div class="card">
+            <h3>🧠 Smart Detection</h3>
+            <p>Stable prediction logic prevents gesture repetition.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎯 Accurate</h3>
+            <p>Landmark based training improves accuracy significantly.</p>
+        </div>
+    </div>
+
+</div>
+
+<script>
+
+function startCamera(){
+    document.getElementById("videoSection").style.display="block";
+    document.getElementById("videoFeed").src="/video";
+}
+
+function stopCamera(){
+    document.getElementById("videoFeed").src="";
+    document.getElementById("videoSection").style.display="none";
+}
+function goToGuide(){
+    window.location.href="/guide";
+}
+
+function goToDescription(){
+    window.location.href="/description";
+}
+function goHome(){
+    window.location.href = "/";
+}
+
+</script>
+
+</body>
+</html>

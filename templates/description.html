@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Supported Gestures</title>
+
+    <style>
+        body{
+            background:#0f172a;
+            font-family:'Segoe UI',sans-serif;
+            color:white;
+            padding:40px;
+            text-align:center;
+        }
+
+        h1{
+            color:#22d3ee;
+            margin-bottom:40px;
+        }
+
+        .grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+            gap:30px;
+        }
+
+        .card{
+            background:#1e293b;
+            padding:20px;
+            border-radius:20px;
+            box-shadow:0 10px 30px rgba(0,0,0,0.5);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-8px);
+            box-shadow:0 0 20px #22d3ee;
+        }
+
+        .card img{
+            width:120px;
+            height:120px;
+            object-fit:contain;
+            margin-bottom:15px;
+        }
+
+        .card p{
+            font-size:16px;
+            color:#cbd5e1;
+        }
+
+        .back{
+            margin-top:50px;
+            padding:12px 25px;
+            background:#22d3ee;
+            border:none;
+            border-radius:10px;
+            cursor:pointer;
+            font-weight:bold;
+        }
+    </style>
+</head>
+<body>
+
+<h1>🖐 Supported Gestures</h1>
+
+<div class="grid">
+
+    {% for gesture in gestures %}
+    <div class="card">
+        <img src="{{ url_for('static', filename='gestures/' + gesture + '.jpg') }}">
+        <p>{{ gesture }}</p>
+    </div>
+    {% endfor %}
+
+</div>
+
+<button class="back" onclick="window.location.href='/calculator'">
+    Back to Calculator
+</button>
+
+</body>
+</html>
